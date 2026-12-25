@@ -64,7 +64,7 @@
 
     <properties>
         <revision>1.39</revision>
-        <asciidoctor.maven.plugin.version>3.2.0</asciidoctor.maven.plugin.version>
+        <asciidoctor.maven.plugin.version>3.3.0</asciidoctor.maven.plugin.version>
         <asciidoctorj-diagram.version>3.2.1</asciidoctorj-diagram.version>
     </properties>
 
