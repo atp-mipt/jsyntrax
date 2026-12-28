@@ -47,7 +47,7 @@
         <!-- Produced bytecode is Java 11; tests and tooling run on Java 21 (see the enforcer rules below). -->
         <java.release>11</java.release>
         <java.test.release>21</java.test.release>
-        <maven.enforcer.plugin.version>3.7.0</maven.enforcer.plugin.version>
+        <maven.enforcer.plugin.version>3.8.0</maven.enforcer.plugin.version>
         <maven.surefire.plugin.version>3.7.0</maven.surefire.plugin.version>
         <junit.version>6.1.3</junit.version>
         <maven.assembly.plugin.version>3.8.0</maven.assembly.plugin.version>
